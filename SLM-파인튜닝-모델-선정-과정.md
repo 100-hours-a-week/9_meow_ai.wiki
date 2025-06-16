@@ -422,17 +422,17 @@
 
 | **별칭** | **모델명** | **방식** | **model dtype** | **Inference dtype** | **Mixed precision** | **출력 형식 적절성** | **출력 길이** | **이모티콘 사용** | **말투 변경** | **추론 속도 (sec)** | **vRAM 사용량** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **GEMINI** | Gemini-flash-2.0 | API LLM | 비공개 (likely mixed) | 비공개 (자동 최적화) | ☑️ (Auto) | ✅ 적절 | ✅ 적절 | ✅ 적절 | ✅ 적절 | 0.5~1.5초 | - |
-| **CLOVAX_1** ✅ | haebo/Meow-HyperCLOVAX-1.5B_FullFT_fp32_0527 | FullFT | fp32 | fp32 |  | ✅ 적절 | ❌ 과다 | ✅ 적절 | ✅ 적절 | 6~7초 | 6352MiB |
-| **CLOVAX_1_1** | haebo/Meow-HyperCLOVAX-1.5B_FullFT_fp32_0527 | FullFT | fp32 | fp16 | ☑️ | ✅ 적절 | ❌ 과다 | ❌ 과다 | ✅ 적절 | 5~6초 | 3220MiB |
-| **CLOVAX_2** | haebo/Meow-HyperCLOVAX-1.5B_LoRA_fp16_0527 | LoRA | fp16 | fp16 |  | ✅ 적절 | ✅ 적절 | ❌ 부족 | ❌ 부족 | 1~7초 | 3624MiB |
-| **CLOVAX_3** | haebo/Meow-HyperCLOVAX-1.5B_QLoRA_nf4_0527 | QLoRA | nf4 | fp16 | ☑️ | ✅ 적절 | ✅ 적절 | ✅ 적절 | ❌ 부족 | 1~3초 | 3536MiB  |
-| **Qwen_1** | haebo/Meow-Qwen2.5-7B_LoRA_8bit_0527 | QLoRA | 8bit | 8bit |  | ❌ 부적절 | ❌ 부족 | ❌ 부족 | ❌ 부족 | 36-37초 | 9140MiB |
-| **Qwen_2** | haebo/Meow-Qwen2.5-7B_QLoRA_nf4_0527 | QLoRA | nf4 | fp16 | ☑️ | ❌ 부적절 | ❌ 부족 | ❌ 부족 | ❌ 부족 | 15~16초 | 7148MiB |
-| **Kanana_1** | haebo/Meow-kanana1.5-2.1B_QLoRA_nf4_0527 | QLoRA | nf4 | fp16 | ☑️ | ✅ 적절 | ✅ 적절 | ❌ 부족 | ❌ 부족 | 15~16초 | 2562MiB |
-| **Kanana_2** | haebo/Meow-kanana1.5-2.1B_LoRA_fp16_0527 | LoRA | fp16 | fp16 |  | ❌ 부적절 | ❌ 과다 | ❌ 부족 | ❌ 부족 | 9~10초 | 4708MiB |
-| **Kanana_3** | haebo/Meow-kanana1.5-2.1B_FullFT_fp32_0527 | FullFT | fp32 | fp32 |  | ✅ 적절 | ❌ 과다 | ✅ 적절 | ❌ 부족 | 8-9초 | 8524MiB |
-| **Mistral_1** | haebo/Meow-Mistral-7B_QLoRA_nf4_0527 | QLoRA | nf4 | fp16 | ☑️ | ✅ 적절 | ✅ 적절 | ❌ 부족 | ❌ 부족 | 7~16초 | 7152MiB |
+| **GEMINI** | Gemini-flash-2.0 | API LLM | 비공개 (likely mixed) | 비공개 (자동 최적화) | ☑️ (Auto) | ✅ | ✅ | ✅ | ✅ | 0.5~1.5초 | - |
+| **CLOVAX_1** ✅ | haebo/Meow-HyperCLOVAX-1.5B_FullFT_fp32_0527 | FullFT | fp32 | fp32 |  | ✅ | ❌ | ✅ | ✅ | 6~7초 | 6352MiB |
+| **CLOVAX_1_1** | haebo/Meow-HyperCLOVAX-1.5B_FullFT_fp32_0527 | FullFT | fp32 | fp16 | ☑️ | ✅ | ❌ | ❌ | ✅ | 5~6초 | 3220MiB |
+| **CLOVAX_2** | haebo/Meow-HyperCLOVAX-1.5B_LoRA_fp16_0527 | LoRA | fp16 | fp16 |  | ✅ | ✅ | ❌ | ❌ | 1~7초 | 3624MiB |
+| **CLOVAX_3** | haebo/Meow-HyperCLOVAX-1.5B_QLoRA_nf4_0527 | QLoRA | nf4 | fp16 | ☑️ | ✅ | ✅ | ✅ | ❌ | 1~3초 | 3536MiB  |
+| **Qwen_1** | haebo/Meow-Qwen2.5-7B_LoRA_8bit_0527 | QLoRA | 8bit | 8bit |  | ❌ | ❌ | ❌ | ❌ | 36-37초 | 9140MiB |
+| **Qwen_2** | haebo/Meow-Qwen2.5-7B_QLoRA_nf4_0527 | QLoRA | nf4 | fp16 | ☑️ | ❌ | ❌ | ❌ | ❌ | 15~16초 | 7148MiB |
+| **Kanana_1** | haebo/Meow-kanana1.5-2.1B_QLoRA_nf4_0527 | QLoRA | nf4 | fp16 | ☑️ | ✅ | ✅| ❌ | ❌ | 15~16초 | 2562MiB |
+| **Kanana_2** | haebo/Meow-kanana1.5-2.1B_LoRA_fp16_0527 | LoRA | fp16 | fp16 |  | ❌ | ❌ | ❌ | ❌ | 9~10초 | 4708MiB |
+| **Kanana_3** | haebo/Meow-kanana1.5-2.1B_FullFT_fp32_0527 | FullFT | fp32 | fp32 |  | ✅ | ❌ | ✅ | ❌ | 8-9초 | 8524MiB |
+| **Mistral_1** | haebo/Meow-Mistral-7B_QLoRA_nf4_0527 | QLoRA | nf4 | fp16 | ☑️ | ✅| ✅ | ❌ | ❌ | 7~16초 | 7152MiB |
 
 - **출력 형식 적절성**: 프론프트와의 일관성 유지 유무
 - **이상한 문장 포함**: 무관한 출력, 문법 오류 등
